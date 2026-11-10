@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/t1chita/t1chita/main/dist/swiftbird.svg" alt="Swift Bird Migration — a bird flying across my contribution graph">
-</p>
-
 # Temuri Chitashvili (Temo)
 
 iOS Developer based in Tbilisi, Georgia 🇬🇪 — building fintech software by day, indie apps by night.
