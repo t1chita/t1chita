@@ -41,16 +41,6 @@ iOS Developer based in Tbilisi, Georgia 🇬🇪 — building fintech software b
 
 ---
 
-### 🚀 Other side projects
-
-- **Gymvio** — gym management SaaS for Georgian fitness clubs, aiming to compete with PerfectGym
-- **Twodle** — a couples doodle widget: one partner draws, the other sees it live on their home screen
-- **Keep: OpenWebUI Client** — a native iOS client for self-hosted Open WebUI servers
-
-> I lean toward one-time-purchase pricing over subscriptions, and I'm drawn to visual, widget-heavy, watchOS-friendly apps.
-
----
-
 ### 📈 Building in public
 
 I share progress on indie projects across **X (Twitter)**, **TikTok**, and **Reddit** — from paywall experiments to mascot animations to marketing flops and wins.
