@@ -1,52 +1,27 @@
-<p>
-  <a href="https://github.com/t1chita">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/hero-phone.webp">
-      <img src="assets/hero.webp" width="100%" alt="Temur Chitashvili. I build iOS apps, and teach people to build theirs.">
-    </picture>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/t1chita"><img src="assets/card-hero.webp" width="100%" alt="Temur Chitashvili. I build iOS apps, and teach people to build theirs."></a></td>
+    <td width="50%"><a href="https://apps.apple.com/ru/app/tbc-bank-uzbekistan-biznes/id6742987402"><img src="assets/card-tbc.webp" width="100%" alt="TBC Uzbekistan. Business banking for about 40,000 customers."></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://apps.apple.com/us/app/maxxd-ai-calorie-counter/id6757455131"><img src="assets/card-maxxd.webp" width="100%" alt="Maxxd. A calorie counter and workout coach in one app."></a></td>
+    <td width="50%"><a href="https://tbcbank.ge/en/tbc-education/it-academy/ios-development"><img src="assets/card-academy.webp" width="100%" alt="TBC IT Academy. I started here as an intern. Now I’m a mentor."></a></td>
+  </tr>
+</table>
 
 I’m Temur, an iOS developer in Tbilisi. I work on SpaceBank, a [business banking app](https://apps.apple.com/ru/app/tbc-bank-uzbekistan-biznes/id6742987402) with about 40,000 business customers at TBC Uzbekistan. I also publish my own apps, and mentor at TBC IT Academy.
 
 ## Apps I’ve built for companies
 
-<p>
-  <a href="https://apps.apple.com/ru/app/tbc-bank-uzbekistan-biznes/id6742987402">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/tbc-phone.webp">
-      <img src="assets/tbc.webp" width="100%" alt="Two screens of the TBC Uzbekistan business app: transfers and the home screen. Business banking for about 40,000 customers.">
-    </picture>
-  </a>
-</p>
-
 **[TBC Uzbekistan (SpaceBank)](https://apps.apple.com/ru/app/tbc-bank-uzbekistan-biznes/id6742987402)** · iOS developer since September 2023
 
 The bank’s app for businesses, in English, Russian and Uzbek. I built its Teams feature with digital signatures, worked on payroll, onboarding and loans, and made the UI components that 6–7 feature modules share.
-
-<p>
-  <a href="https://apps.apple.com/us/app/maxxd-ai-calorie-counter/id6757455131">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/maxxd-phone.webp">
-      <img src="assets/maxxd.webp" width="100%" alt="Two Maxxd screens: calories left today and a workout. A calorie counter and workout coach in one app.">
-    </picture>
-  </a>
-</p>
 
 **[Maxxd](https://apps.apple.com/us/app/maxxd-ai-calorie-counter/id6757455131)** · Freelance, June 2025 to June 2026
 
 Take a photo of a meal and it logs the calories and macros, then plans your workouts. I designed the app, built it from scratch and released it for a client. It’s rated 4.8 from 167 ratings on the US App Store.
 
 ## Mentoring
-
-<p>
-  <a href="https://tbcbank.ge/en/tbc-education/it-academy/ios-development">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/academy-phone.webp">
-      <img src="assets/academy.webp" width="100%" alt="Temur Chitashvili with arms crossed, next to the TBC IT Academy name. I started here as an intern. Now I’m a mentor.">
-    </picture>
-  </a>
-</p>
 
 **[TBC IT Academy](https://tbcbank.ge/en/tbc-education/it-academy/ios-development)** · Lead iOS developer mentor since December 2026
 
