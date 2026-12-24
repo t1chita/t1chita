@@ -37,6 +37,23 @@ The bank’s app for businesses, in English, Russian and Uzbek. I built its Team
 
 Take a photo of a meal and it logs the calories and macros, then plans your workouts. I designed the app, built it from scratch and released it for a client. It’s rated 4.8 from 167 ratings on the US App Store.
 
+## Mentoring
+
+<p>
+  <a href="https://tbcbank.ge/en/tbc-education/it-academy/ios-development">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/academy-phone.webp">
+      <img src="assets/academy.webp" width="100%" alt="Temur Chitashvili with arms crossed, next to the TBC IT Academy name. I started here as an intern. Now I’m a mentor.">
+    </picture>
+  </a>
+</p>
+
+**[TBC IT Academy](https://tbcbank.ge/en/tbc-education/it-academy/ios-development)** · Lead iOS developer mentor since December 2026
+
+I look after the students’ assignments, give them feedback and stay in touch with them through the iOS course. It’s online, free and has 30 places.
+
+I also wrote the assignments for an introductory iOS course taught in Georgian.
+
 ## My own apps
 
 <table>
@@ -93,10 +110,6 @@ I also built **[AI Investigation Engine](https://github.com/t1chita/AI-Investiga
 
 **iOS Developer Intern, TBC IT Academy** · May to Sep 2023
 - One of 30 people chosen from 600 applicants. Finished fifth.
-
-## Mentoring
-
-I’m back at TBC IT Academy, where I started as an intern, as its lead iOS developer mentor from December 2026. I also wrote the assignments for an introductory iOS course taught in Georgian.
 
 ## What I work with
 
