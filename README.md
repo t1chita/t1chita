@@ -9,11 +9,11 @@
   </tr>
 </table>
 
-I’m Temur, an iOS developer in Tbilisi. I work on SpaceBank, a [business banking app](https://apps.apple.com/ru/app/tbc-bank-uzbekistan-biznes/id6742987402) with about 40,000 business customers at TBC Uzbekistan. I also publish my own apps, and mentor at TBC IT Academy.
+I’m Temur, an iOS developer in Tbilisi. I work at TBC Uzbekistan on its [business banking app](https://apps.apple.com/ru/app/tbc-bank-uzbekistan-biznes/id6742987402), which has about 40,000 business customers. I also publish my own apps, and mentor at TBC IT Academy.
 
 ## Apps I’ve built for companies
 
-**[TBC Uzbekistan (SpaceBank)](https://apps.apple.com/ru/app/tbc-bank-uzbekistan-biznes/id6742987402)** · iOS developer since September 2023
+**[TBC Uzbekistan](https://apps.apple.com/ru/app/tbc-bank-uzbekistan-biznes/id6742987402)** · iOS developer since September 2023
 
 The bank’s app for businesses, in English, Russian and Uzbek. I built its Teams feature with digital signatures, worked on payroll, onboarding and loans, and made the UI components that 6–7 feature modules share.
 
@@ -25,7 +25,7 @@ Take a photo of a meal and it logs the calories and macros, then plans your work
 
 **[TBC IT Academy](https://tbcbank.ge/en/tbc-education/it-academy/ios-development)** · Lead iOS developer mentor since December 2026
 
-I look after the students’ assignments, give them feedback and stay in touch with them through the iOS course. It’s online, free and has 30 places.
+I run assignments and code review for the iOS course, alongside a lecturer and another mentor. I review students’ code for architecture, concurrency, data handling and tests, and give feedback the way a team does on a pull request. When someone gets stuck, we debug it together.
 
 I also wrote the assignments for an introductory iOS course taught in Georgian.
 
@@ -34,7 +34,7 @@ I also wrote the assignments for an introductory iOS course taught in Georgian.
 <table>
   <tr>
     <td><img src="assets/icon-pilestack.webp" width="40" height="40" alt=""></td>
-    <td><a href="https://apps.apple.com/us/app/pilestack-link-saver/id6767052477"><b>PileStack</b></a><br>Brings your saved links back to you.</td>
+    <td><a href="https://apps.apple.com/us/app/pilestack-link-saver/id6767052477"><b>PileStack - Link Saver</b></a><br>Brings your saved links back to you.</td>
   </tr>
   <tr>
     <td><img src="assets/icon-norte.webp" width="40" height="40" alt=""></td>
@@ -46,7 +46,7 @@ I also wrote the assignments for an introductory iOS course taught in Georgian.
   </tr>
   <tr>
     <td><img src="assets/icon-keep.webp" width="40" height="40" alt=""></td>
-    <td><a href="https://github.com/t1chita/keep"><b>Keep</b></a><br>Private AI chat on your own server.</td>
+    <td><a href="https://github.com/t1chita/keep"><b>Keep: OpenWebUI Client</b></a><br>Private AI chat on your own server.</td>
   </tr>
   <tr>
     <td><img src="assets/icon-petmydock.webp" width="40" height="40" alt=""></td>
@@ -67,7 +67,7 @@ I also built **[AI Investigation Engine](https://github.com/t1chita/AI-Investiga
   </a>
 </p>
 
-**iOS Developer, TBC Uzbekistan (SpaceBank)** · Sep 2023 to now
+**iOS Developer, TBC Uzbekistan** · Sep 2023 to now
 - Took over a crashing Resolver to Swinject migration, made it stable and unblocked six engineers.
 - Built a shared library of about 20 UI components, used in 6–7 feature modules. It cut feature development time by an estimated 30%.
 - Delivered the Teams feature end to end, from roles and invitations to E-IMZO digital signatures.
@@ -75,8 +75,8 @@ I also built **[AI Investigation Engine](https://github.com/t1chita/AI-Investiga
 - Added Amplitude analytics across the app, and push notifications that open the right screen.
 
 **Indie iOS Developer, my own apps** · Jul 2024 to now
-- Released Norte, PileStack and StudMarket on the App Store in 2026.
-- Built Keep, an AI chat app, and PetMyDock for the Mac.
+- Released Norte, PileStack - Link Saver and StudMarket on the App Store in 2026.
+- Built Keep: OpenWebUI Client, an AI chat app, and PetMyDock for the Mac.
 - Earlier projects: FinMate and BudgetMe for budgets, BoxBell for timing boxing rounds, and Subslyst for tracking subscriptions.
 
 **Freelance iOS Developer, Maxxd** · Jun 2025 to Jun 2026
@@ -101,4 +101,4 @@ I’m learning applied AI engineering in public as *chita.builds*.
 
 A job, an app, a mentoring question or just hello. Write in Georgian or English.
 
-[t1chitashvili@gmail.com](mailto:t1chitashvili@gmail.com) · [LinkedIn](https://www.linkedin.com/in/temurchitashvili/) · [Upwork](https://www.upwork.com/freelancers/t1chitashvili)
+[t1chitashvili@gmail.com](mailto:t1chitashvili@gmail.com) · [LinkedIn](https://www.linkedin.com/in/temurchitashvili/) · [Instagram](https://www.instagram.com/chita.builds/) · [X](https://x.com/temch1t) · [Upwork](https://www.upwork.com/freelancers/t1chitashvili)
